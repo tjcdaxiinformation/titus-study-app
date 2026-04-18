@@ -1,198 +1,561 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="zh-TW">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2685.4">
-  <style type="text/css">
-    body {background-color: #0d121f}
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #4689cc; -webkit-text-stroke: #4689cc}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #c27e65; -webkit-text-stroke: #c27e65}
-    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #8cd3fe; -webkit-text-stroke: #8cd3fe}
-    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #cacaca; -webkit-text-stroke: #cacaca}
-    p.p5 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #a7c598; -webkit-text-stroke: #a7c598}
-    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #cacaca; -webkit-text-stroke: #cacaca; min-height: 16.0px}
-    p.p7 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #6d7378; -webkit-text-stroke: #6d7378}
-    span.s1 {font-kerning: none; background-color: #171818}
-    span.s2 {font-kerning: none; color: #8cd3fe; background-color: #171818; -webkit-text-stroke: 0px #8cd3fe}
-    span.s3 {font-kerning: none; color: #6d6d6d; background-color: #171818; -webkit-text-stroke: 0px #6d6d6d}
-    span.s4 {font-kerning: none; color: #4689cc; background-color: #171818; -webkit-text-stroke: 0px #4689cc}
-    span.s5 {font-kerning: none; color: #cacaca; background-color: #171818; -webkit-text-stroke: 0px #cacaca}
-    span.s6 {font-kerning: none; color: #c27e65; background-color: #171818; -webkit-text-stroke: 0px #c27e65}
-    span.s7 {font-kerning: none; color: #d4d4d4; background-color: #171818; -webkit-text-stroke: 0px #d4d4d4}
-    span.s8 {font-kerning: none; color: #71c083; background-color: #171818; -webkit-text-stroke: 0px #71c083}
-    span.s9 {font-kerning: none; color: #a7c598; background-color: #171818; -webkit-text-stroke: 0px #a7c598}
-    span.s10 {font-kerning: none}
-    span.s11 {font-kerning: none; color: #6d7378; background-color: #171818; -webkit-text-stroke: 0px #6d7378}
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>提多書概論與應用</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .nav-btn.active {
+            border-bottom-width: 4px;
+            border-color: #d97706;
+            color: #d97706;
+        }
+        .fade-in {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
 </head>
-<body>
-<p class="p1"><span class="s1">&lt;!DOCTYPE</span><span class="s2"> html</span><span class="s1">&gt;</span></p>
-<p class="p2"><span class="s3">&lt;</span><span class="s4">html</span><span class="s5"> </span><span class="s2">lang</span><span class="s3">=</span><span class="s1">"zh-TW"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s3">&lt;</span><span class="s1">head</span><span class="s3">&gt;</span></p>
-<p class="p3"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">meta</span><span class="s5"> </span><span class="s1">charset</span><span class="s3">=</span><span class="s6">"UTF-8"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">meta</span><span class="s5"> </span><span class="s2">name</span><span class="s3">=</span><span class="s1">"viewport"</span><span class="s5"> </span><span class="s2">content</span><span class="s3">=</span><span class="s1">"width=device-width, initial-scale=1.0"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">title</span><span class="s3">&gt;</span><span class="s1">115年大溪青教組訪問行程海報</span><span class="s3">&lt;/</span><span class="s4">title</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">script</span><span class="s5"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://cdn.tailwindcss.com"</span><span class="s3">&gt;&lt;/</span><span class="s4">script</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">link</span><span class="s5"> </span><span class="s2">href</span><span class="s3">=</span><span class="s1">"https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&amp;display=swap"</span><span class="s5"> </span><span class="s2">rel</span><span class="s3">=</span><span class="s1">"stylesheet"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s1">style</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s4">body</span><span class="s1"> </span><span class="s7">{</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">font-family:</span><span class="s1"> </span><span class="s8">'Noto+Sans+TC'</span><span class="s7">,</span><span class="s1"> </span><span class="s6">sans-serif</span><span class="s7">;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">background-color:</span><span class="s1"> #f3f4f6</span><span class="s7">;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s7">}</span></p>
-<p class="p1"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">.poster-card</span><span class="s5"> </span><span class="s7">{</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">background:</span><span class="s1"> #ffffff</span><span class="s7">;</span></p>
-<p class="p5"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s2">box-shadow:</span><span class="s5"> </span><span class="s1">0</span><span class="s5"> </span><span class="s1">10px</span><span class="s5"> </span><span class="s1">25px</span><span class="s5"> </span><span class="s1">-5px</span><span class="s5"> </span><span class="s6">rgba(</span><span class="s1">0</span><span class="s7">,</span><span class="s5"> </span><span class="s1">0</span><span class="s7">,</span><span class="s5"> </span><span class="s1">0</span><span class="s7">,</span><span class="s5"> </span><span class="s1">0.1</span><span class="s6">)</span><span class="s7">,</span><span class="s5"> </span><span class="s1">0</span><span class="s5"> </span><span class="s1">8px</span><span class="s5"> </span><span class="s1">10px</span><span class="s5"> </span><span class="s1">-6px</span><span class="s5"> </span><span class="s6">rgba(</span><span class="s1">0</span><span class="s7">,</span><span class="s5"> </span><span class="s1">0</span><span class="s7">,</span><span class="s5"> </span><span class="s1">0</span><span class="s7">,</span><span class="s5"> </span><span class="s1">0.1</span><span class="s6">)</span><span class="s7">;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s7">}</span></p>
-<p class="p1"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">.bg-nature</span><span class="s5"> </span><span class="s7">{</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">background-color:</span><span class="s1"> #ecf3f0</span><span class="s7">;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s2">background-image:</span><span class="s5"> </span><span class="s1">radial-gradient(</span><span class="s5">#d1fae5 </span><span class="s9">1px</span><span class="s7">,</span><span class="s5"> </span><span class="s1">transparent</span><span class="s5"> </span><span class="s9">1px</span><span class="s1">)</span><span class="s7">;</span></p>
-<p class="p3"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">background-size:</span><span class="s5"> </span><span class="s9">20px</span><span class="s5"> </span><span class="s9">20px</span><span class="s7">;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s7">}</span></p>
-<p class="p1"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">.timeline-line::before</span><span class="s5"> </span><span class="s7">{</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">content:</span><span class="s1"> </span><span class="s8">''</span><span class="s7">;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">position:</span><span class="s1"> </span><span class="s6">absolute</span><span class="s7">;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">left:</span><span class="s1"> </span><span class="s9">11px</span><span class="s7">;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">top:</span><span class="s1"> </span><span class="s9">10px</span><span class="s7">;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">bottom:</span><span class="s1"> </span><span class="s9">10px</span><span class="s7">;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">width:</span><span class="s1"> </span><span class="s9">2px</span><span class="s7">;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">background-color:</span><span class="s1"> #10b981</span><span class="s7">;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">opacity:</span><span class="s1"> </span><span class="s9">0.3</span><span class="s7">;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s7">}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>@</span><span class="s4">media</span><span class="s1"> </span><span class="s4">print</span><span class="s1"> </span><span class="s7">{</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>.no-print { </span><span class="s2">display:</span><span class="s1"> </span><span class="s6">none</span><span class="s7">;</span><span class="s1"> </span><span class="s7">}</span></p>
-<p class="p3"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s4">body</span><span class="s5"> </span><span class="s7">{</span><span class="s5"> </span><span class="s1">background:</span><span class="s5"> </span><span class="s6">white</span><span class="s7">;</span><span class="s5"> </span><span class="s1">padding:</span><span class="s5"> </span><span class="s9">0</span><span class="s7">;</span><span class="s5"> </span><span class="s7">}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s4">.poster-card</span><span class="s1"> </span><span class="s7">{</span><span class="s1"> </span><span class="s2">box-shadow:</span><span class="s1"> </span><span class="s6">none</span><span class="s7">;</span><span class="s1"> </span><span class="s2">border:</span><span class="s1"> </span><span class="s9">1px</span><span class="s1"> </span><span class="s6">solid</span><span class="s1"> #eee</span><span class="s7">;</span><span class="s1"> </span><span class="s7">}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
-<p class="p1"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">style</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s3">&lt;/</span><span class="s1">head</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s3">&lt;</span><span class="s4">body</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"p-4 md:p-8 flex justify-center items-center min-h-screen"</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s10"></span><br></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"poster-card max-w-4xl w-full rounded-3xl overflow-hidden border-t-8 border-emerald-600"</span><span class="s3">&gt;</span></p>
-<p class="p7"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">&lt;!-- Header --&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"bg-emerald-600 p-8 text-white text-center relative"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"absolute top-4 right-4 text-emerald-200 opacity-20"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">svg</span><span class="s5"> </span><span class="s2">width</span><span class="s3">=</span><span class="s1">"100"</span><span class="s5"> </span><span class="s2">height</span><span class="s3">=</span><span class="s1">"100"</span><span class="s5"> </span><span class="s2">viewBox</span><span class="s3">=</span><span class="s1">"0 0 24 24"</span><span class="s5"> </span><span class="s2">fill</span><span class="s3">=</span><span class="s1">"currentColor"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">path</span><span class="s5"> </span><span class="s2">d</span><span class="s3">=</span><span class="s1">"M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,11 17,8 17,8Z"</span><span class="s5"> </span><span class="s3">/&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s4">svg</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">h2</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-xl font-medium mb-2 opacity-90 tracking-widest"</span><span class="s3">&gt;</span><span class="s5">🌿 團契生活．主內契合</span><span class="s3">&lt;/</span><span class="s4">h2</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">h1</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-4xl md:text-5xl font-bold mb-4"</span><span class="s3">&gt;</span><span class="s5">115年 大溪青教組訪問</span><span class="s3">&lt;/</span><span class="s4">h1</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"flex flex-wrap justify-center gap-4 text-lg"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">span</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"bg-emerald-700/50 px-4 py-1 rounded-full border border-emerald-400/30"</span><span class="s3">&gt;</span><span class="s5">📅 6/6 (六) - 6/7 (日)</span><span class="s3">&lt;/</span><span class="s4">span</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">span</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"bg-emerald-700/50 px-4 py-1 rounded-full border border-emerald-400/30"</span><span class="s3">&gt;</span><span class="s5">📍 新林．林口．八里</span><span class="s3">&lt;/</span><span class="s4">span</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s10"></span><br></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"p-6 md:p-10 grid grid-cols-1 lg:grid-cols-2 gap-8 bg-nature"</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
-<p class="p7"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">&lt;!-- Day 1 Section --&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"space-y-6"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"flex items-center gap-3 border-b-2 border-emerald-200 pb-2"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">span</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"bg-emerald-600 text-white w-10 h-10 rounded-lg flex items-center justify-center font-bold"</span><span class="s3">&gt;</span><span class="s5">D1</span><span class="s3">&lt;/</span><span class="s4">span</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">h3</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-2xl font-bold text-emerald-800"</span><span class="s3">&gt;</span><span class="s5">06/06 週六</span><span class="s3">&lt;/</span><span class="s4">h3</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s10"></span><br></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"relative timeline-line space-y-4"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s11">&lt;!-- Event Item --&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"relative pl-10"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"absolute left-0 top-1.5 w-6 h-6 bg-emerald-500 rounded-full flex items-center justify-center text-white text-[10px] ring-4 ring-white"</span><span class="s3">&gt;</span><span class="s5">1</span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-sm text-emerald-600 font-bold uppercase tracking-tighter"</span><span class="s3">&gt;</span><span class="s5">07:30 - 08:00</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">h4</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"text-lg font-bold text-gray-800"</span><span class="s3">&gt;</span><span class="s1">大溪教會集合 ➔ 出發</span><span class="s3">&lt;/</span><span class="s4">h4</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"text-sm text-gray-500"</span><span class="s3">&gt;</span><span class="s1">準備踏上美好的訪問旅程</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s10"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"relative pl-10"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"absolute left-0 top-1.5 w-6 h-6 bg-emerald-500 rounded-full flex items-center justify-center text-white text-[10px] ring-4 ring-white"</span><span class="s3">&gt;</span><span class="s5">2</span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-sm text-emerald-600 font-bold tracking-tighter"</span><span class="s3">&gt;</span><span class="s5">09:30 - 13:00</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">h4</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-lg font-bold text-gray-800"</span><span class="s3">&gt;</span><span class="s5">新林教會聚會</span><span class="s3">&lt;/</span><span class="s4">h4</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"text-sm text-gray-500"</span><span class="s3">&gt;</span><span class="s1">11:30 午餐與茶敘時間</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s10"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"relative pl-10"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"absolute left-0 top-1.5 w-6 h-6 bg-emerald-500 rounded-full flex items-center justify-center text-white text-[10px] ring-4 ring-white"</span><span class="s3">&gt;</span><span class="s5">3</span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-sm text-emerald-600 font-bold tracking-tighter"</span><span class="s3">&gt;</span><span class="s5">13:30 - 19:00</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">h4</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-lg font-bold text-gray-800"</span><span class="s3">&gt;</span><span class="s5">林口教會聚會</span><span class="s3">&lt;/</span><span class="s4">h4</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"text-sm text-gray-500"</span><span class="s3">&gt;</span><span class="s1">15:30 青教組聯合上課</span><span class="s3">&lt;</span><span class="s4">br</span><span class="s3">&gt;</span><span class="s1">17:30 晚餐與休息時間</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s10"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"relative pl-10"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"absolute left-0 top-1.5 w-6 h-6 bg-emerald-500 rounded-full flex items-center justify-center text-white text-[10px] ring-4 ring-white"</span><span class="s3">&gt;</span><span class="s5">4</span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-sm text-emerald-600 font-bold tracking-tighter"</span><span class="s3">&gt;</span><span class="s5">19:00 - 21:00</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">h4</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-lg font-bold text-gray-800 underline decoration-emerald-300 underline-offset-4"</span><span class="s3">&gt;</span><span class="s5">林口 Outlet 自由行</span><span class="s3">&lt;/</span><span class="s4">h4</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"text-sm text-gray-500"</span><span class="s3">&gt;</span><span class="s1">逛街、放鬆心情、感受繁華</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s10"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"relative pl-10"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"absolute left-0 top-1.5 w-6 h-6 bg-emerald-500 rounded-full flex items-center justify-center text-white text-[10px] ring-4 ring-white"</span><span class="s3">&gt;</span><span class="s5">5</span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-sm text-emerald-600 font-bold tracking-tighter"</span><span class="s3">&gt;</span><span class="s5">21:00 - 22:00</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">h4</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-lg font-bold text-gray-800"</span><span class="s3">&gt;</span><span class="s5">洗漱、就寢</span><span class="s3">&lt;/</span><span class="s4">h4</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"text-sm text-gray-500"</span><span class="s3">&gt;</span><span class="s1">於林口教會安歇</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s10"></span><br></p>
-<p class="p7"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s1">&lt;!-- Day 2 Section --&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"space-y-6"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"flex items-center gap-3 border-b-2 border-emerald-200 pb-2"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">span</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"bg-amber-500 text-white w-10 h-10 rounded-lg flex items-center justify-center font-bold"</span><span class="s3">&gt;</span><span class="s5">D2</span><span class="s3">&lt;/</span><span class="s4">span</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">h3</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-2xl font-bold text-amber-800"</span><span class="s3">&gt;</span><span class="s5">06/07 週日</span><span class="s3">&lt;/</span><span class="s4">h3</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s10"></span><br></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"relative timeline-line space-y-4"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"relative pl-10"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"absolute left-0 top-1.5 w-6 h-6 bg-amber-500 rounded-full flex items-center justify-center text-white text-[10px] ring-4 ring-white"</span><span class="s3">&gt;</span><span class="s5">6</span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-sm text-amber-600 font-bold tracking-tighter"</span><span class="s3">&gt;</span><span class="s5">08:00 - 09:30</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">h4</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"text-lg font-bold text-gray-800"</span><span class="s3">&gt;</span><span class="s1">早禱會 ➔ 早餐時間</span><span class="s3">&lt;/</span><span class="s4">h4</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"text-sm text-gray-500"</span><span class="s3">&gt;</span><span class="s1">開啟充滿活力的一天</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s10"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"relative pl-10"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"absolute left-0 top-1.5 w-6 h-6 bg-amber-500 rounded-full flex items-center justify-center text-white text-[10px] ring-4 ring-white"</span><span class="s3">&gt;</span><span class="s5">7</span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-sm text-amber-600 font-bold tracking-tighter"</span><span class="s3">&gt;</span><span class="s5">09:30 - 12:30</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">h4</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-lg font-bold text-gray-800"</span><span class="s3">&gt;</span><span class="s5">八里左岸漫遊</span><span class="s3">&lt;/</span><span class="s4">h4</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"text-sm text-gray-500"</span><span class="s3">&gt;</span><span class="s1">10:30 騎腳踏車吹海風</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s10"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"relative pl-10"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"absolute left-0 top-1.5 w-6 h-6 bg-amber-500 rounded-full flex items-center justify-center text-white text-[10px] ring-4 ring-white"</span><span class="s3">&gt;</span><span class="s5">8</span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-sm text-amber-600 font-bold tracking-tighter"</span><span class="s3">&gt;</span><span class="s5">12:30 - 14:00</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">h4</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-lg font-bold text-gray-800"</span><span class="s3">&gt;</span><span class="s5">海鮮餐廳饗宴</span><span class="s3">&lt;/</span><span class="s4">h4</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"text-sm text-gray-500"</span><span class="s3">&gt;</span><span class="s1">品嚐當地鮮美料理</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s10"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"relative pl-10"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"absolute left-0 top-1.5 w-6 h-6 bg-amber-500 rounded-full flex items-center justify-center text-white text-[10px] ring-4 ring-white"</span><span class="s3">&gt;</span><span class="s5">9</span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-sm text-amber-600 font-bold tracking-tighter"</span><span class="s3">&gt;</span><span class="s5">14:00</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">h4</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"text-lg font-bold text-gray-800"</span><span class="s3">&gt;</span><span class="s1">滿載而歸 ➔ 回程</span><span class="s3">&lt;/</span><span class="s4">h4</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"text-sm text-gray-500"</span><span class="s3">&gt;</span><span class="s1">帶著美好的回憶返回大溪</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s10"></span><br></p>
-<p class="p7"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s1">&lt;!-- Tips / Notes --&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"mt-8 bg-white/60 border border-emerald-100 p-4 rounded-xl"</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">h5</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"font-bold text-emerald-800 mb-2"</span><span class="s3">&gt;</span><span class="s5">💡 溫馨提醒</span><span class="s3">&lt;/</span><span class="s4">h5</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;</span><span class="s4">ul</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"text-sm text-gray-600 space-y-1 list-disc list-inside"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">li</span><span class="s3">&gt;</span><span class="s1">請攜帶換洗物、個人藥品及水壺</span><span class="s3">&lt;/</span><span class="s4">li</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">li</span><span class="s3">&gt;</span><span class="s1">林口地區天氣多變，建議帶件薄外套</span><span class="s3">&lt;/</span><span class="s4">li</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span></span><span class="s3">&lt;</span><span class="s4">li</span><span class="s3">&gt;</span><span class="s1">騎單車請注意安全並做好防曬</span><span class="s3">&lt;/</span><span class="s4">li</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span></span><span class="s3">&lt;/</span><span class="s4">ul</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s10"></span><br></p>
-<p class="p7"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s1">&lt;!-- Footer --&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;</span><span class="s4">div</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"bg-gray-50 p-6 text-center border-t border-gray-100"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s6">"text-gray-400 text-sm italic"</span><span class="s3">&gt;</span><span class="s1">"我們在主裡合而為一，共享喜樂生命"</span><span class="s3">&lt;/</span><span class="s4">p</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s5"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;</span><span class="s4">button</span><span class="s5"> </span><span class="s2">onclick</span><span class="s3">=</span><span class="s1">"window.print()"</span><span class="s5"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"no-print mt-4 bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2 rounded-full font-medium transition-colors"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>列印行程表</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s3">&lt;/</span><span class="s4">button</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s4">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s10"></span><br></p>
-<p class="p1"><span class="s3">&lt;/</span><span class="s1">body</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s3">&lt;/</span><span class="s1">html</span><span class="s3">&gt;</span></p>
+<body class="bg-stone-50 text-stone-800 font-sans antialiased min-h-screen flex flex-col">
+
+    <!-- Chosen Palette: Warm Neutrals (Stone) with Amber (#d97706) and Emerald (#059669) accents representing antiquity, light, and spiritual growth. -->
+    
+    <!-- Application Structure Plan: A dashboard-style SPA with tabbed navigation. This structure was chosen because it breaks down the linear theological report into digestible, thematic modules: Overview, Background, Shepherding, Witness, and an Interactive Quiz. This allows users to explore specific topics non-linearly, enhancing study and retention for church members and workers. -->
+    
+    <!-- Visualization & Content Choices: 
+         1. Report Info: Overall thematic structure -> Goal: Inform/Organize -> Viz: Doughnut Chart (Chart.js) -> Interaction: Hover for percentages -> Justification: Shows the balance of Paul's teachings visually.
+         2. Report Info: Historical Timeline -> Goal: Organize/Relationships -> Viz: Canvas-based Timeline -> Interaction: Responsive redrawing -> Justification: Clarifies the sequence of events leading to the letter without using SVG.
+         3. Report Info: Worker Qualifications -> Goal: Compare/Inform -> Viz: Radar Chart (Chart.js) -> Interaction: Hover for details -> Justification: Effectively maps multi-dimensional character traits required for church leaders.
+         4. Report Info: Study Guide -> Goal: Engagement/Testing -> Viz: Interactive text inputs -> Interaction: Typing and checking answers -> Justification: Transforms the static worksheet into an active learning tool. -->
+    
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+
+    <header class="bg-stone-900 text-stone-100 shadow-md sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-2xl font-bold tracking-wider flex items-center gap-2">
+                    <span class="text-amber-500">📖</span> 提多書研經
+                </div>
+                <div class="hidden md:flex space-x-8" id="desktop-nav">
+                    <button class="nav-btn active font-medium py-2 transition-colors hover:text-amber-400" data-target="section-overview">概論與主題</button>
+                    <button class="nav-btn font-medium py-2 transition-colors hover:text-amber-400" data-target="section-background">背景與時地</button>
+                    <button class="nav-btn font-medium py-2 transition-colors hover:text-amber-400" data-target="section-shepherding">牧養教會</button>
+                    <button class="nav-btn font-medium py-2 transition-colors hover:text-amber-400" data-target="section-witness">生命見證</button>
+                    <button class="nav-btn font-medium py-2 transition-colors hover:text-amber-400" data-target="section-quiz">課後測驗</button>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-stone-100 hover:text-amber-400 text-2xl">☰</button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-stone-800 pb-4 px-4">
+            <button class="block nav-btn active w-full text-left py-3 border-b border-stone-700" data-target="section-overview">概論與主題</button>
+            <button class="block nav-btn w-full text-left py-3 border-b border-stone-700" data-target="section-background">背景與時地</button>
+            <button class="block nav-btn w-full text-left py-3 border-b border-stone-700" data-target="section-shepherding">牧養教會</button>
+            <button class="block nav-btn w-full text-left py-3 border-b border-stone-700" data-target="section-witness">生命見證</button>
+            <button class="block nav-btn w-full text-left py-3" data-target="section-quiz">課後測驗</button>
+        </div>
+    </header>
+
+    <main class="flex-grow max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
+
+        <section id="section-overview" class="content-section fade-in">
+            <div class="bg-white rounded-xl shadow-sm border border-stone-200 p-6 md:p-10">
+                <h1 class="text-3xl md:text-4xl font-bold text-stone-900 mb-4 border-l-4 border-amber-500 pl-4">第七課：提多書概論與應用</h1>
+                
+                <p class="text-lg text-stone-600 mb-8 leading-relaxed">
+                    本區塊為您介紹《提多書》的核心主旨與教學目標。這卷被稱為「教牧書信」的經典，不僅是寫給提多的個人指導，更是今日教會經營與信徒生活的重要藍圖。透過下方的圖表與主題經文，您能快速掌握本書信的結構重點，了解保羅在牧養、真理與行為見證上的比重分配。
+                </p>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+                    <div class="bg-stone-50 p-8 rounded-lg border border-stone-100 relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-amber-400 to-emerald-500"></div>
+                        <h2 class="text-xl font-bold text-stone-800 mb-4 flex items-center gap-2"><span class="text-2xl">✨</span> 主題經文</h2>
+                        <blockquote class="text-xl italic text-stone-700 leading-relaxed">
+                            「祂為我們捨了自己，要贖我們脫離一切罪惡，又潔淨我們，特作自己的子民，熱心為善。」
+                        </blockquote>
+                        <p class="text-right text-stone-500 mt-4 font-semibold">— 多二 14</p>
+                        
+                        <div class="mt-8">
+                            <h3 class="font-bold text-stone-800 mb-3 border-b pb-2">🎯 教學目標</h3>
+                            <ul class="space-y-3 text-stone-600">
+                                <li class="flex items-start gap-2"><span class="text-emerald-600">✓</span> 認識教會牧養的精神。</li>
+                                <li class="flex items-start gap-2"><span class="text-emerald-600">✓</span> 追求基督徒的生命成長。</li>
+                                <li class="flex items-start gap-2"><span class="text-emerald-600">✓</span> 彰顯信仰的見證。</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col items-center">
+                        <h3 class="text-lg font-bold text-stone-800 mb-2 text-center">書信內容結構分析</h3>
+                        <p class="text-sm text-stone-500 mb-4 text-center">此甜甜圈圖展示了《提多書》中主要教導主題的比例分配。請將游標懸停於區塊上以檢視詳細數據與說明。</p>
+                        <div class="chart-container">
+                            <canvas id="overviewChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="section-background" class="content-section hidden fade-in">
+            <h2 class="text-3xl font-bold text-stone-900 mb-6 border-l-4 border-amber-500 pl-4">背景與人物時地</h2>
+            
+            <p class="text-lg text-stone-600 mb-8 leading-relaxed">
+                了解一卷書信，必須先認識其時代背景與收信人。本區塊將帶您探討使徒保羅與其屬靈真兒子提多的關係，以及他們在革哩底島（Crete）所面臨的艱鉅挑戰。下方的互動式時間軸為您梳理了保羅與提多同工的關鍵歷史節點，幫助您建立清晰的時空觀念。
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-stone-200">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center text-amber-600 text-2xl">👤</div>
+                        <h3 class="text-2xl font-bold text-stone-800">受信者：提多</h3>
+                    </div>
+                    <ul class="space-y-3 text-stone-600 ml-2">
+                        <li class="flex items-start gap-2"><span class="text-amber-500">▪</span> <strong>身分：</strong>希臘人，保羅親自帶領歸主或積極培養的同工。</li>
+                        <li class="flex items-start gap-2"><span class="text-amber-500">▪</span> <strong>關係：</strong>保羅稱他為「照著我們共信之道作我真兒子的」。</li>
+                        <li class="flex items-start gap-2"><span class="text-amber-500">▪</span> <strong>特質：</strong>靈性堅強、成熟、經驗豐富、不畏艱難。</li>
+                        <li class="flex items-start gap-2"><span class="text-amber-500">▪</span> <strong>事蹟：</strong>多次被派往解決教會困難（如哥林多教會），後被留在革哩底島繼續工作。</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-stone-200">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-600 text-2xl">✍️</div>
+                        <h3 class="text-2xl font-bold text-stone-800">作者：保羅與寫作背景</h3>
+                    </div>
+                    <ul class="space-y-3 text-stone-600 ml-2">
+                        <li class="flex items-start gap-2"><span class="text-emerald-500">▪</span> <strong>背景：</strong>主後 62 年保羅於羅馬獲釋，展開新旅程，與提多同赴革哩底島。</li>
+                        <li class="flex items-start gap-2"><span class="text-emerald-500">▪</span> <strong>寫作時間/地點：</strong>約主後 63-65 年間，於腓立比地區寫成。</li>
+                        <li class="flex items-start gap-2"><span class="text-emerald-500">▪</span> <strong>寫作原因：</strong>革哩底島工作艱辛。保羅為鼓勵提多堅持純正真理，教導信徒遠離當地不良習俗並防備錯誤異端。</li>
+                        <li class="flex items-start gap-2"><span class="text-emerald-500">▪</span> <strong>定位：</strong>與提摩太前、後書同屬「教牧書信」。</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-stone-900 rounded-xl shadow-sm overflow-hidden p-6 text-stone-100">
+                <h3 class="text-xl font-bold mb-2 text-amber-400">歷史時間軸</h3>
+                <p class="text-sm text-stone-400 mb-6">呈現保羅與提多同工的歷史軌跡。當視窗縮放時，時間軸會自動重新繪製以適應螢幕。</p>
+                <div class="w-full h-48 relative">
+                    <canvas id="timelineCanvas" class="absolute inset-0 w-full h-full"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section id="section-shepherding" class="content-section hidden fade-in">
+            <h2 class="text-3xl font-bold text-stone-900 mb-6 border-l-4 border-emerald-500 pl-4">如何牧養神的教會</h2>
+            
+            <p class="text-lg text-stone-600 mb-8 leading-relaxed">
+                教會是神的身體，牧養工作至關重要。本區塊詳細列出保羅給予提多的牧養策略，包含教導的正確心態、工人應具備的條件，以及抵禦異端的方法。您可以點擊下方的主題卡片探索文字細節，並透過右側的雷達圖，直觀地了解一位「忠心工人」在各項品格上應追求的均衡發展。
+            </p>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="space-y-4">
+                    <div class="bg-white border border-stone-200 rounded-lg overflow-hidden shadow-sm transition-all hover:shadow-md">
+                        <button class="w-full flex justify-between items-center p-5 bg-stone-50 text-left font-bold text-lg text-stone-800 focus:outline-none" onclick="toggleAccordion('acc1')">
+                            <span class="flex items-center gap-2"><span class="text-emerald-600">💡</span> 1. 認清教導的意義</span>
+                            <span id="icon-acc1" class="text-stone-400 transform transition-transform">▼</span>
+                        </button>
+                        <div id="acc1" class="p-5 border-t border-stone-200 text-stone-600 bg-white">
+                            <ul class="list-disc pl-5 space-y-2">
+                                <li><strong>以增進選民的信心為方向：</strong>建立在神過去的奇妙作為與主耶穌身上，而非人的才能或地位。</li>
+                                <li><strong>以神的真理為原則：</strong>不以私意強解，講論總要合乎純正的道理（整本聖經的啟示）。</li>
+                                <li><strong>以真實的愛為動力：</strong>防備貪不義之財而欺哄人。命令的總歸就是愛，出自清潔的心、無虧的良心與無偽的信心。</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="bg-white border border-stone-200 rounded-lg overflow-hidden shadow-sm transition-all hover:shadow-md">
+                        <button class="w-full flex justify-between items-center p-5 bg-stone-50 text-left font-bold text-lg text-stone-800 focus:outline-none" onclick="toggleAccordion('acc2')">
+                            <span class="flex items-center gap-2"><span class="text-emerald-600">🛡️</span> 2. 推選忠心的工人</span>
+                            <span id="icon-acc2" class="text-stone-400 transform transition-transform rotate-180">▼</span>
+                        </button>
+                        <div id="acc2" class="p-5 border-t border-stone-200 text-stone-600 bg-white hidden">
+                            <ul class="list-disc pl-5 space-y-2">
+                                <li><strong>良好的身家狀況：</strong>只作一個婦人的丈夫，兒女信主，建立基督化家庭的榜樣。</li>
+                                <li><strong>良好的信德表現：</strong>無可指責，不任性、不暴躁、不因酒滋事、不貪財；樂意接待、好善、莊重、公平、聖潔自持。</li>
+                                <li><strong>堅持順服神的真理：</strong>存謙卑尊重的心溝通，堅守真實的道理，能將純正教訓勸化人並駁倒爭辯者。</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="bg-white border border-stone-200 rounded-lg overflow-hidden shadow-sm transition-all hover:shadow-md">
+                        <button class="w-full flex justify-between items-center p-5 bg-stone-50 text-left font-bold text-lg text-stone-800 focus:outline-none" onclick="toggleAccordion('acc3')">
+                            <span class="flex items-center gap-2"><span class="text-emerald-600">⚔️</span> 3. 防備異端與邪教</span>
+                            <span id="icon-acc3" class="text-stone-400 transform transition-transform rotate-180">▼</span>
+                        </button>
+                        <div id="acc3" class="p-5 border-t border-stone-200 text-stone-600 bg-white hidden">
+                            <ul class="list-disc pl-5 space-y-2">
+                                <li><strong>純正真理的教導：</strong>幫助信徒明白正確真理，建立判斷原則，追求公義、信德、仁愛、和平。</li>
+                                <li><strong>認清世俗的錯誤：</strong>不受奉割禮者或世俗遺傳影響，遠離無知的辯論和家譜的空談。</li>
+                                <li><strong>防備貪戀物質的心：</strong>看穿異端背後貪戀物質的邪念（「他們的神就是自己的肚腹」），貪心會使人遠離真理。</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-stone-200 flex flex-col items-center">
+                    <h3 class="text-xl font-bold text-stone-800 mb-2">忠心工人的品格指標</h3>
+                    <p class="text-sm text-stone-500 mb-4 text-center">雷達圖展示了提多書一章中對長老/工人的多維度要求，強調靈性與生活見證的均衡。圖表中展示了理想狀態（滿分）以供對照。</p>
+                    <div class="chart-container w-full">
+                        <canvas id="workerChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="section-witness" class="content-section hidden fade-in">
+            <h2 class="text-3xl font-bold text-stone-900 mb-6 border-l-4 border-amber-500 pl-4">展現基督徒生命的見證</h2>
+            
+            <p class="text-lg text-stone-600 mb-8 leading-relaxed">
+                信仰不僅是教義，更是生命的實踐。本區塊探討基督徒如何在得救後，於不同的社會身分中活出神的榮耀。請點擊下方的各個身分卡片，了解保羅對於各個角色所提出的具體生活規範與見證要求。這有助於我們將經文應用於日常的家庭、職場與社會關係中。
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-xl border-l-4 border-stone-300 shadow-sm hover:border-amber-500 transition-colors cursor-default group">
+                    <h3 class="text-xl font-bold text-stone-800 mb-3 flex items-center gap-2"><span class="text-2xl group-hover:scale-110 transition-transform">🕊️</span> 體認救恩的意義</h3>
+                    <p class="text-stone-600 leading-relaxed">
+                        主耶穌已完成救恩（多二11），目的是贖我們脫離罪惡，潔淨我們作祂的子民，並<strong>熱心為善</strong>。我們必須除去不敬虔與世俗情慾，在今世自守、公義、敬虔度日。
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border-l-4 border-stone-300 shadow-sm hover:border-amber-500 transition-colors cursor-default group">
+                    <h3 class="text-xl font-bold text-stone-800 mb-3 flex items-center gap-2"><span class="text-2xl group-hover:scale-110 transition-transform">⚖️</span> 善盡身分的職責</h3>
+                    <p class="text-stone-600 leading-relaxed">
+                        在屬靈上我們是平等的兒女，但在肉體中需盡本分：
+                        <br>▪ <strong>教會：</strong>年長者作年輕人榜樣。
+                        <br>▪ <strong>家庭：</strong>夫妻、父母、兒女各盡其職。
+                        <br>▪ <strong>社會：</strong>僕人為主人盡心，作世上光鹽。
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border-l-4 border-stone-300 shadow-sm hover:border-amber-500 transition-colors cursor-default group">
+                    <h3 class="text-xl font-bold text-stone-800 mb-3 flex items-center gap-2"><span class="text-2xl group-hover:scale-110 transition-transform">🌟</span> 堅持美好行為的見證</h3>
+                    <p class="text-stone-600 leading-relaxed">
+                        從世界分別出來，行事原則必與世人不同，即使被誤解毀謗，仍需堅持品行端正。不要毀謗，不要爭競，總要和平，向眾人大顯溫柔（多三2）。
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border-l-4 border-stone-300 shadow-sm hover:border-amber-500 transition-colors cursor-default group">
+                    <h3 class="text-xl font-bold text-stone-800 mb-3 flex items-center gap-2"><span class="text-2xl group-hover:scale-110 transition-transform">❤️</span> 以體諒的心宣傳福音</h3>
+                    <p class="text-stone-600 leading-relaxed">
+                        看見他人罪惡時不應只有厭惡，要思想「我們從前也是無知、悖逆...常存惡毒嫉妒」。存體貼的心，深信他們藉著神的憐憫與聖靈的更新也能改變（多三3-5）。
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-10 bg-stone-100 p-8 rounded-xl text-center border border-stone-200">
+                <h3 class="text-2xl font-bold text-stone-800 mb-4">結語：等候榮耀顯現</h3>
+                <p class="text-lg text-stone-600 max-w-3xl mx-auto italic">
+                    主的福音必定傳遍天下。我們共同學習經營教會，使每位同靈靈性得照顧，彰顯美好見證。在神的保守中，一同「等候所盼望的福，並等候至大的神和我們救主耶穌基督的榮耀顯現」（多二13）。
+                </p>
+            </div>
+        </section>
+
+        <section id="section-quiz" class="content-section hidden fade-in">
+            <h2 class="text-3xl font-bold text-stone-900 mb-6 border-l-4 border-emerald-500 pl-4">學員本學習單互動測驗</h2>
+            
+            <p class="text-lg text-stone-600 mb-8 leading-relaxed">
+                本區塊將講義末尾的「學習單」轉化為互動式的填空測驗。請根據您在前面章節所學到的知識，在空格內輸入正確的字詞，並點擊下方按鈕檢查答案。這是一個幫助您自我檢視學習成果、加深記憶的實用工具。
+            </p>
+
+            <div class="bg-white p-8 rounded-xl shadow-sm border border-stone-200 max-w-4xl mx-auto">
+                <div class="space-y-8">
+                    
+                    <div class="p-4 bg-stone-50 rounded-lg border border-stone-200">
+                        <p class="text-lg text-stone-800 leading-relaxed">
+                            1. 監督既是神的 <input type="text" class="quiz-input border-b-2 border-stone-400 bg-transparent w-20 text-center text-amber-600 font-bold focus:outline-none focus:border-amber-500" data-answer="管家"> ，必須無可指責，不 <input type="text" class="quiz-input border-b-2 border-stone-400 bg-transparent w-20 text-center text-amber-600 font-bold focus:outline-none focus:border-amber-500" data-answer="任性"> ，不 <input type="text" class="quiz-input border-b-2 border-stone-400 bg-transparent w-20 text-center text-amber-600 font-bold focus:outline-none focus:border-amber-500" data-answer="暴躁"> ，不因酒滋事，不打人，不貪 <input type="text" class="quiz-input border-b-2 border-stone-400 bg-transparent w-20 text-center text-amber-600 font-bold focus:outline-none focus:border-amber-500" data-answer="無義"> 之財。(多一7)
+                        </p>
+                    </div>
+
+                    <div class="p-4 bg-stone-50 rounded-lg border border-stone-200">
+                        <p class="text-lg text-stone-800 leading-relaxed">
+                            2. 祂為我們捨了 <input type="text" class="quiz-input border-b-2 border-stone-400 bg-transparent w-20 text-center text-amber-600 font-bold focus:outline-none focus:border-amber-500" data-answer="自己"> ，要贖我們脫離一切 <input type="text" class="quiz-input border-b-2 border-stone-400 bg-transparent w-20 text-center text-amber-600 font-bold focus:outline-none focus:border-amber-500" data-answer="罪惡"> ，又潔淨我們，特作自己的 <input type="text" class="quiz-input border-b-2 border-stone-400 bg-transparent w-20 text-center text-amber-600 font-bold focus:outline-none focus:border-amber-500" data-answer="子民"> ，熱心 <input type="text" class="quiz-input border-b-2 border-stone-400 bg-transparent w-20 text-center text-amber-600 font-bold focus:outline-none focus:border-amber-500" data-answer="為善"> 。(多二14)
+                        </p>
+                    </div>
+
+                    <div class="p-4 bg-stone-50 rounded-lg border border-stone-200">
+                        <p class="text-lg text-stone-800 leading-relaxed">
+                            3. 祂便救了我們；並不是因我們自己 <input type="text" class="quiz-input border-b-2 border-stone-400 bg-transparent w-24 text-center text-amber-600 font-bold focus:outline-none focus:border-amber-500" data-answer="所行的義"> ，乃是照祂的 <input type="text" class="quiz-input border-b-2 border-stone-400 bg-transparent w-20 text-center text-amber-600 font-bold focus:outline-none focus:border-amber-500" data-answer="憐憫"> ，藉著 <input type="text" class="quiz-input border-b-2 border-stone-400 bg-transparent w-20 text-center text-amber-600 font-bold focus:outline-none focus:border-amber-500" data-answer="重生"> 的洗和 <input type="text" class="quiz-input border-b-2 border-stone-400 bg-transparent w-20 text-center text-amber-600 font-bold focus:outline-none focus:border-amber-500" data-answer="聖靈"> 的更新。(多三5)
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mt-8 flex justify-center gap-4">
+                    <button id="check-answers-btn" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-8 rounded-full shadow-md transition-colors">
+                        檢查答案
+                    </button>
+                    <button id="show-answers-btn" class="bg-stone-200 hover:bg-stone-300 text-stone-700 font-bold py-3 px-8 rounded-full transition-colors">
+                        顯示正解
+                    </button>
+                </div>
+                <div id="quiz-result" class="mt-4 text-center font-bold text-lg hidden"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-stone-900 text-stone-400 py-6 text-center mt-auto">
+        <p>第七課 提多書概論與應用 - 互動式研經紀錄</p>
+    </footer>
+
+    <script>
+        const navBtns = document.querySelectorAll('.nav-btn');
+        const sections = document.querySelectorAll('.content-section');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        let chartsInitialized = false;
+        let overviewChartInstance = null;
+        let workerChartInstance = null;
+
+        navBtns.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                navBtns.forEach(b => b.classList.remove('active', 'text-amber-400', 'border-b-4'));
+                const targetBtns = document.querySelectorAll(`.nav-btn[data-target="${e.target.dataset.target}"]`);
+                targetBtns.forEach(tb => {
+                    tb.classList.add('active');
+                    if(tb.closest('#desktop-nav')) {
+                        tb.classList.add('border-b-4', 'border-amber-500', 'text-amber-500');
+                    } else {
+                        tb.classList.add('text-amber-500');
+                    }
+                });
+                
+                sections.forEach(sec => sec.classList.add('hidden'));
+                
+                const targetId = e.target.dataset.target;
+                const targetSec = document.getElementById(targetId);
+                targetSec.classList.remove('hidden');
+                
+                mobileMenu.classList.add('hidden');
+
+                if (targetId === 'section-overview' && !overviewChartInstance) {
+                    initCharts();
+                } else if (targetId === 'section-shepherding' && !workerChartInstance) {
+                    initWorkerChart();
+                } else if (targetId === 'section-background') {
+                    drawTimeline();
+                }
+            });
+        });
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        function toggleAccordion(id) {
+            const el = document.getElementById(id);
+            const icon = document.getElementById('icon-' + id);
+            if (el.classList.contains('hidden')) {
+                el.classList.remove('hidden');
+                icon.classList.remove('rotate-180');
+            } else {
+                el.classList.add('hidden');
+                icon.classList.add('rotate-180');
+            }
+        }
+
+        function initCharts() {
+            const ctx1 = document.getElementById('overviewChart');
+            if(ctx1) {
+                overviewChartInstance = new Chart(ctx1, {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['牧養教會的指導', '信徒生命的見證', '防備異端與邪教', '背景與問候'],
+                        datasets: [{
+                            data: [40, 35, 15, 10],
+                            backgroundColor: ['#059669', '#d97706', '#dc2626', '#78716c'],
+                            borderWidth: 0
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: {
+                                position: 'bottom',
+                                labels: { font: { family: 'sans-serif' } }
+                            },
+                            tooltip: {
+                                callbacks: {
+                                    label: function(context) {
+                                        return context.label + ': 約 ' + context.parsed + '%';
+                                    }
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+        }
+
+        function initWorkerChart() {
+            const ctx2 = document.getElementById('workerChart');
+            if(ctx2) {
+                workerChartInstance = new Chart(ctx2, {
+                    type: 'radar',
+                    data: {
+                        labels: ['家庭榜樣', '自控節制', '樂意接待', '堅守真理', '品格聖潔'],
+                        datasets: [{
+                            label: '忠心工人的標準',
+                            data: [10, 10, 10, 10, 10],
+                            backgroundColor: 'rgba(5, 150, 105, 0.2)',
+                            borderColor: 'rgba(5, 150, 105, 1)',
+                            pointBackgroundColor: 'rgba(5, 150, 105, 1)',
+                            pointBorderColor: '#fff',
+                            pointHoverBackgroundColor: '#fff',
+                            pointHoverBorderColor: 'rgba(5, 150, 105, 1)'
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        scales: {
+                            r: {
+                                angleLines: { color: 'rgba(0,0,0,0.1)' },
+                                grid: { color: 'rgba(0,0,0,0.1)' },
+                                pointLabels: { font: { size: 14 } },
+                                ticks: { display: false, max: 10, min: 0 }
+                            }
+                        },
+                        plugins: {
+                            legend: { display: false },
+                            tooltip: {
+                                callbacks: {
+                                    label: function() {
+                                        return '保羅要求的必備特質';
+                                    }
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+        }
+
+        function drawTimeline() {
+            const canvas = document.getElementById('timelineCanvas');
+            if(!canvas) return;
+            const ctx = canvas.getContext('2d');
+            const parent = canvas.parentElement;
+            canvas.width = parent.clientWidth;
+            canvas.height = parent.clientHeight;
+
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            const w = canvas.width;
+            const h = canvas.height;
+            const lineY = h / 2;
+
+            ctx.beginPath();
+            ctx.moveTo(50, lineY);
+            ctx.lineTo(w - 50, lineY);
+            ctx.strokeStyle = '#57534e'; 
+            ctx.lineWidth = 4;
+            ctx.stroke();
+
+            const nodes = [
+                { xPos: 0.1, year: '< 主後 50', text: '提多與保羅開始同工', detail: '被派往哥林多等教會' },
+                { xPos: 0.5, year: '主後 62', text: '保羅羅馬獲釋', detail: '同赴革哩底島' },
+                { xPos: 0.9, year: '主後 63-65', text: '撰寫提多書', detail: '於腓立比寫作' }
+            ];
+
+            nodes.forEach(node => {
+                const x = 50 + (w - 100) * node.xPos;
+                
+                ctx.beginPath();
+                ctx.arc(x, lineY, 10, 0, 2 * Math.PI);
+                ctx.fillStyle = '#d97706'; 
+                ctx.fill();
+                ctx.lineWidth = 3;
+                ctx.strokeStyle = '#1c1917'; 
+                ctx.stroke();
+
+                ctx.fillStyle = '#f5f5f4'; 
+                ctx.font = 'bold 16px sans-serif';
+                ctx.textAlign = 'center';
+                ctx.fillText(node.year, x, lineY - 25);
+
+                ctx.fillStyle = '#a8a29e'; 
+                ctx.font = '14px sans-serif';
+                ctx.fillText(node.text, x, lineY + 30);
+                
+                ctx.fillStyle = '#78716c';
+                ctx.font = '12px sans-serif';
+                ctx.fillText(node.detail, x, lineY + 50);
+            });
+        }
+
+        window.addEventListener('resize', () => {
+            const bgSec = document.getElementById('section-background');
+            if(!bgSec.classList.contains('hidden')) {
+                drawTimeline();
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            initCharts();
+            
+            const checkBtn = document.getElementById('check-answers-btn');
+            const showBtn = document.getElementById('show-answers-btn');
+            const inputs = document.querySelectorAll('.quiz-input');
+            const resultMsg = document.getElementById('quiz-result');
+
+            checkBtn.addEventListener('click', () => {
+                let correctCount = 0;
+                inputs.forEach(input => {
+                    const ans = input.dataset.answer;
+                    const val = input.value.trim();
+                    if(val === ans) {
+                        input.classList.remove('text-amber-600', 'text-red-500');
+                        input.classList.add('text-emerald-600');
+                        correctCount++;
+                    } else {
+                        input.classList.remove('text-amber-600', 'text-emerald-600');
+                        input.classList.add('text-red-500');
+                    }
+                });
+                
+                resultMsg.classList.remove('hidden', 'text-emerald-600', 'text-red-500');
+                if(correctCount === inputs.length) {
+                    resultMsg.textContent = '太棒了！全數正確 🎉';
+                    resultMsg.classList.add('text-emerald-600');
+                } else {
+                    resultMsg.textContent = `答對了 ${correctCount} / ${inputs.length} 格，繼續努力！`;
+                    resultMsg.classList.add('text-amber-600');
+                }
+            });
+
+            showBtn.addEventListener('click', () => {
+                inputs.forEach(input => {
+                    input.value = input.dataset.answer;
+                    input.classList.remove('text-red-500', 'text-amber-600');
+                    input.classList.add('text-emerald-600');
+                });
+                resultMsg.classList.remove('hidden');
+                resultMsg.textContent = '已顯示正確解答。';
+                resultMsg.classList.add('text-emerald-600');
+            });
+        });
+    </script>
 </body>
 </html>
